@@ -1,0 +1,7 @@
+[project]
+name = "day4-agent-evaluation"
+version = "0.1.0"
+requires-python = ">=3.12.12"
+dependencies = [
+    "google-adk[eval]>=1.20.0",
+]
